@@ -1,8 +1,8 @@
 # Science Illustration Skill
 
-Turn a rough scientific idea into a clean, paper-style figure.
+Create scientific illustrations for your research papers using this skill.
 
-This Codex skill helps product managers, founders, researchers, and technical writers create publication-style scientific schematics without starting from a blank prompt. It is designed for concept diagrams, mechanism explainers, graphical abstracts, workflow figures, and comparison panels.
+This Codex skill helps researchers, product managers, founders, and technical writers create publication-style scientific schematics without starting from a blank prompt. It is designed for research paper figures, concept diagrams, mechanism explainers, graphical abstracts, workflow figures, and comparison panels.
 
 It is not a fake-data generator. The skill avoids invented plots, microscopy, spectra, gel bands, molecular structures, p-values, readouts, and other evidence-like visuals unless you provide the source material.
 
@@ -121,4 +121,3 @@ For product work, the fastest path is usually:
 2. ask for a cleaner version with fewer labels
 3. ask for a designer handoff shot list
 4. use the final image as a direction-setting reference
-
